@@ -1,0 +1,4426 @@
+{
+  "generatedAt": "2026-06-22T17:50:13.426Z",
+  "sourceDirectory": "C:\\Users\\USER\\Downloads",
+  "sources": [
+    {
+      "campus": "Mangu Campus",
+      "file": "MANGU CAMPUS MAY TO AUGUST 2026 UPDATED DRAFT TEACHING TIMETABLE.xlsx",
+      "sheet": "page 1",
+      "rows": 1000,
+      "columns": 5,
+      "entries": 491,
+      "blocks": 55,
+      "layout": "time columns by weekday rows"
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "file": "NAIROBI CITY CAMPUS MAY TO AUGUST 2026 UPDATED DRAFT TEACHING TIMETABLE.xlsx",
+      "sheet": "page 1",
+      "rows": 449,
+      "columns": 4,
+      "entries": 328,
+      "blocks": 17,
+      "layout": "time columns by weekday rows"
+    },
+    {
+      "campus": "Pure Online",
+      "file": "PURE ONLINE MAY TO AUGUST 2026 UPDATED DRAFT TEACHING TIMETABLE.xlsx",
+      "sheet": "page 1",
+      "rows": 2520,
+      "columns": 2,
+      "entries": 1258,
+      "blocks": 139,
+      "layout": "day-time rows"
+    },
+    {
+      "campus": "Ruiru Campus",
+      "file": "RUIRU CAMPUS MAY TO AUGUST 2026 UPDATED DRAFT TEACHING TIMETABLE.xlsx",
+      "sheet": "page 1",
+      "rows": 1618,
+      "columns": 26,
+      "entries": 1361,
+      "blocks": 164,
+      "layout": "time columns by weekday rows"
+    },
+    {
+      "campus": "Pure Online",
+      "file": "MBA PURE ONLINE.xlsx",
+      "sheet": "page 1 ",
+      "rows": 1000,
+      "columns": 26,
+      "entries": 12,
+      "blocks": 3,
+      "layout": "day-time rows"
+    },
+    {
+      "campus": "Pure Online",
+      "file": "MSC IT and Computer Science.xlsx",
+      "sheet": "MSC IT",
+      "rows": 1033,
+      "columns": 26,
+      "entries": 8,
+      "blocks": 5,
+      "layout": "day-time rows"
+    },
+    {
+      "campus": "Pure Online",
+      "file": "MSC IT and Computer Science.xlsx",
+      "sheet": "MSC CS",
+      "rows": 234,
+      "columns": 26,
+      "entries": 8,
+      "blocks": 3,
+      "layout": "day-time rows"
+    },
+    {
+      "campus": "Pure Online",
+      "file": "PHD BUSINESS ADMINISTRATION.xlsx",
+      "sheet": "page 1 ",
+      "rows": 950,
+      "columns": 26,
+      "entries": 3,
+      "blocks": 1,
+      "layout": "day-time rows"
+    },
+    {
+      "campus": "Pure Online",
+      "file": "PHD COMPUTER SCIENCE.xlsx",
+      "sheet": "page 1",
+      "rows": 1000,
+      "columns": 26,
+      "entries": 2,
+      "blocks": 1,
+      "layout": "day-time rows"
+    }
+  ],
+  "totalEntries": 3471,
+  "totalBlocks": 388,
+  "campuses": [
+    "Mangu Campus",
+    "Nairobi City Campus",
+    "Pure Online",
+    "Ruiru Campus"
+  ],
+  "courses": [
+    "Bachelor of Accounting and Finance",
+    "Bachelor of Arts in Journalism",
+    "Bachelor of Business Administration and Management",
+    "Bachelor of Business Information Technology",
+    "Bachelor of Commerce",
+    "Bachelor of Computer Science",
+    "Bachelor of Education",
+    "Bachelor of Environmental Studies",
+    "Bachelor of Hospitality and Tourism Management",
+    "Bachelor of International Relations and Diplomacy",
+    "Bachelor of Media and Digital Communication",
+    "Bachelor of Psychology",
+    "Bachelor of Purchasing and Supply Management",
+    "Bachelor of Science in Information Technology",
+    "Bachelor of Science in Nursing",
+    "Bachelor of Science in Telecommunication",
+    "Bachelor of Software Engineering",
+    "BDS Programme",
+    "BHSM Programme",
+    "BPT Programme",
+    "CDM Programme",
+    "Certificate in Business Management",
+    "Certificate in Community Development",
+    "Certificate in Electrical and Electronics Engineering",
+    "Certificate in Finance and Banking",
+    "Certificate in Information Communication Technology",
+    "Certificate in Journalism and Media Studies",
+    "Diploma in Communication and Media Studies",
+    "Diploma in Electrical Engineering",
+    "Diploma in Fashion and Textile Design",
+    "Diploma in Software Engineering",
+    "Doctor of Philosophy in Business Administration and Management",
+    "Doctor of Philosophy in Computer Science",
+    "Master of Business Administration",
+    "Master of Science in Computer Science",
+    "Master of Science in Information Technology"
+  ],
+  "classGroups": [
+    "BAF Y1S1",
+    "BAF Y1S2",
+    "BAF Y2S1",
+    "BAF Y2S2",
+    "BAF Y3S1",
+    "BAF Y3S2",
+    "BAF Y4S1",
+    "BAF Y4S2",
+    "BAJ Y2S1",
+    "BAJ Y3S2",
+    "BAJ Y4S1",
+    "BAJ Y4S2",
+    "BBAM Y1S1",
+    "BBAM Y1S2",
+    "BBAM Y2S1",
+    "BBAM Y2S2",
+    "BBAM Y3S1 ACCOUNTING",
+    "BBAM Y3S1 FINANCE",
+    "BBAM Y3S1 HUMAN RESOURCE",
+    "BBAM Y3S1 HUMAN RESOURCES",
+    "BBAM Y3S1 MARKETING",
+    "BBAM Y3S2 ACCOUNTING",
+    "BBAM Y3S2 FINANCE",
+    "BBAM Y3S2 HUMAN RESOURCE",
+    "BBAM Y3S2 HUMAN RESOURCES",
+    "BBAM Y3S2 MARKETING",
+    "BBAM Y4S1 ACCOUNTING",
+    "BBAM Y4S1 FINANCE",
+    "BBAM Y4S1 HUMAN RESOURCE",
+    "BBAM Y4S1 HUMAN RESOURCES",
+    "BBAM Y4S1 MARKETING",
+    "BBAM Y4S2 ACCOUNTING",
+    "BBAM Y4S2 FINANCE",
+    "BBAM Y4S2 HUMAN RESOURCE",
+    "BBAM Y4S2 MARKETING",
+    "BBIT Y1S1",
+    "BBIT Y1S2",
+    "BBIT Y2S1",
+    "BBIT Y2S2",
+    "BBIT Y3S1",
+    "BBIT Y3S2",
+    "BBIT Y4S1",
+    "BBIT Y4S2",
+    "BCOM Y1S1",
+    "BCOM Y1S2",
+    "BCOM Y2S1",
+    "BCOM Y2S2",
+    "BCOM Y3S1 ACCOUNTING",
+    "BCOM Y3S1 FINANCE",
+    "BCOM Y3S1 HUMAN RESOURCE",
+    "BCOM Y3S1 MARKETING",
+    "BCOM Y3S2 ACCOUNTING",
+    "BCOM Y3S2 FINANCE",
+    "BCOM Y3S2 HUMAN RESOURCE",
+    "BCOM Y3S2 MARKETING",
+    "BCOM Y4S1 ACCOUNTING",
+    "BCOM Y4S1 FINANCE",
+    "BCOM Y4S1 HUMAN RESOURCE",
+    "BCOM Y4S1 MARKETING",
+    "BCOM Y4S2 ACCOUNTING",
+    "BCOM Y4S2 FINANCE",
+    "BCOM Y4S2 HUMAN RESOURCE",
+    "BCOM Y4S2 MARKETING",
+    "BCS Y1S1",
+    "BCS Y1S2",
+    "BCS Y2S1",
+    "BCS Y2S2",
+    "BCS Y3S1",
+    "BCS Y3S2",
+    "BCS Y4S1",
+    "BCS Y4S2",
+    "BDS Y1S1",
+    "BDS Y2S1",
+    "BED Y1S2 BIO/GEO",
+    "BED Y1S2 ENGLISH/LITERATURE",
+    "BED Y1S2 GEOGRAPHY/BUSINESS",
+    "BED Y1S2 GEOGRAPHY/CRE",
+    "BED Y1S2 GEOGRAPHY/HISTORY",
+    "BED Y1S2 GEOGRAPHY/KISWAHILI",
+    "BED Y1S2 HISTORY/CRE",
+    "BED Y1S2 KISWAHILI/CRE",
+    "BED Y1S2 KISWAHILI/HISTORY",
+    "BED Y1S2 MATHS/BUSINESS",
+    "BED Y1S2 MATHS/GEOGRAPHY",
+    "BED Y2S1 BIO/CHEM",
+    "BED Y2S1 BIO/GEO",
+    "BED Y2S1 ENGLISH/LITERATURE",
+    "BED Y2S1 GEOGRAPHY/BUSINESS",
+    "BED Y2S1 GEOGRAPHY/CRE",
+    "BED Y2S1 GEOGRAPHY/HISTORY",
+    "BED Y2S1 GEOGRAPHY/KISWAHILI",
+    "BED Y2S1 HISTORY/CRE",
+    "BED Y2S1 HISTORY/KISWAHILI",
+    "BED Y2S1 KISWAHILI/CRE",
+    "BED Y2S1 MATHS/BIO",
+    "BED Y2S1 MATHS/BUSINESS",
+    "BED Y2S1 MATHS/CHEM",
+    "BED Y2S1 MATHS/GEOGRAPHY",
+    "BED Y3S1 ENGLISH/LITERATURE",
+    "BED Y4S2 ENGLISH/LITERATURE",
+    "BED Y4S2 GEOGRAPHY/BUSINESS",
+    "BED Y4S2 GEOGRAPHY/CRE",
+    "BED Y4S2 GEOGRAPHY/HISTORY",
+    "BED Y4S2 GEOGRAPHY/KISWAHILI",
+    "BED Y4S2 HISTORY/CRE",
+    "BED Y4S2 HISTORY/KISWAHILI",
+    "BED Y4S2 KIWAHILI/CRE",
+    "BED Y4S2 MATHS/BUSINESS",
+    "BED Y4S2 MATHS/GEOGRAPHY",
+    "BES Y1S2",
+    "BES Y3S2",
+    "BHSM Y2S1",
+    "BHTM Y1S1",
+    "BHTM Y1S2",
+    "BHTM Y2S1",
+    "BHTM Y2S2",
+    "BHTM Y3S1",
+    "BHTM Y3S2",
+    "BHTM Y4S1",
+    "BHTM Y4S2",
+    "BIRD Y1S1",
+    "BIRD Y1S2",
+    "BIRD Y2S1",
+    "BIRD Y2S2",
+    "BIRD Y3S1",
+    "BIRD Y3S2",
+    "BIRD Y4S1",
+    "BIRD Y4S2",
+    "BMDC Y1S2",
+    "BMDC Y2S1",
+    "BMDC Y2S2",
+    "BMDC Y3S1 DIGITAL JOURNALISM",
+    "BMDC Y3S1 JOURNALISM",
+    "BMDC Y3S1 PR",
+    "BMDC Y3S1 PUBLIC RELATIONS",
+    "BMDC Y3S2 DIGITAL JOURNALISM",
+    "BMDC Y3S2 DJ",
+    "BMDC Y3S2 PR",
+    "BMDC Y3S2 PUBLIC RELATIONS",
+    "BMDC Y4S1 DIGITAL JOURNALISM",
+    "BMDC Y4S1 DJ",
+    "BMDC Y4S1 PR",
+    "BMDC Y4S1 PUBLIC RELATIONS",
+    "BMDC Y4S2 DIGITAL JOURNALISM",
+    "BMDC Y4S2 JOURNALISM",
+    "BMDC Y4S2 PR",
+    "BMDC Y4S2 PUBLIC RELATIONS",
+    "BPSM Y1S1",
+    "BPSM Y1S2",
+    "BPSM Y2S1",
+    "BPSM Y2S2",
+    "BPSM Y3S1",
+    "BPSM Y3S2",
+    "BPSM Y4S1",
+    "BPSM Y4S2",
+    "BPSY Y1S1",
+    "BPSY Y1S2",
+    "BPSY Y2S1",
+    "BPSY Y2S2",
+    "BPSY Y3S1",
+    "BPSY Y3S2",
+    "BPSY Y4S2",
+    "BPT Y2S1",
+    "BPT Y3S1",
+    "BPT Y4S2",
+    "BSCIT Y1S1",
+    "BSCIT Y1S2",
+    "BSCIT Y2S1",
+    "BSCIT Y2S2",
+    "BSCIT Y3S1",
+    "BSCIT Y3S2",
+    "BSCIT Y4S1",
+    "BSCIT Y4S2",
+    "BSE Y1S1",
+    "BSE Y1S2",
+    "BSE Y2S1",
+    "BSE Y2S1 GROUP 2",
+    "BSE Y2S2",
+    "BSE Y3S1",
+    "BSE Y3S2",
+    "BSE Y3S2 GROUP 2",
+    "BSE Y4S1",
+    "BSE Y4S2",
+    "BSN Y1S3",
+    "BST Y2S1",
+    "BST Y2S2",
+    "BST Y4S1",
+    "CBM MOD 1 TERM 1",
+    "CBM MOD 1 TERM 2",
+    "CBM MOD 1 TERM 3",
+    "CBM MOD 2 TERM 1",
+    "CBM MOD 2 TERM 2",
+    "CCF Y1S1",
+    "CCF Y1S2",
+    "CDM Y1S1",
+    "CDM Y1S2",
+    "CEE MOD 1 TERM 1",
+    "CEE MOD 1 TERM 2",
+    "CEE MOD 1 TERM 3",
+    "CEE MOD 2 TERM 1",
+    "CEE MOD 2 TERM 2",
+    "CEE MOD 2 TERM 3",
+    "CEE Y1S1",
+    "CEE Y1S2",
+    "CEE Y2S1",
+    "CFB MOD 1 TERM 1",
+    "CFB MOD 1 TERM 2",
+    "CFB MOD 1 TERM 3",
+    "CFB MOD 2 TERM 1",
+    "CFB MOD 2 TERM 2",
+    "CFB MOD 2 TERM 3",
+    "CICT MOD 1 TERM 1",
+    "CICT MOD 1 TERM 2",
+    "CICT MOD 1 TERM 3",
+    "CICT MOD 2 TERM 1",
+    "CICT MOD 2 TERM 2",
+    "CJMS ZU Y1S1",
+    "CJMS ZU Y1S2",
+    "DCMS ZU Y1S1",
+    "DCMS ZU Y1S2",
+    "DCMS ZU Y2S1",
+    "DCMS ZU Y2S2",
+    "DCMS ZU Y3S1",
+    "DEE MOD 1 TERM 1",
+    "DEE MOD 1 TERM 2",
+    "DEE MOD 1 TERM 3",
+    "DEE MOD 2 TERM 1",
+    "DEE MOD 2 TERM 2",
+    "DEE MOD 2 TERM 3",
+    "DEE MOD 3 TERM 1",
+    "DEE MOD 3 TERM 2",
+    "DEE MOD 3 TERM 3",
+    "DEE Y1S1",
+    "DEE Y1S2",
+    "DEE Y2S1",
+    "DEE Y2S2",
+    "DEE Y3S1",
+    "DEE Y3S2",
+    "DFT Y1S1",
+    "DFT Y1S2",
+    "DFT Y2S1",
+    "DFT Y2S2",
+    "DFT Y3S1",
+    "DOCTOR OF PHILOSOPHY IN BUSINESS ADMINISTRATION AND MANAGEMENT - Y2S1",
+    "DSE Y1S1",
+    "DSE Y1S2",
+    "DSE Y2S1",
+    "DSE Y2S1 GROUP 2",
+    "DSE Y2S2",
+    "DSE Y3S1",
+    "MASTER OF BUSINESS ADMINISTRATION Y2S1 - BUSINESS INTELLIGENCE AND DATA ANALYTICS",
+    "MASTER OF BUSINESS ADMINISTRATION Y2S1 - FINANCE AND INVESTMENT SPECIALIZATION",
+    "MASTER OF BUSINESS ADMINISTRATION Y2S1 - STRATEGIC MANAGEMENT SPECIALIZATION",
+    "MSC COMPUTER SCIENCE Y1S1",
+    "MSC COMPUTER SCIENCE Y1S2",
+    "MSC COMPUTER SCIENCE Y2S1 - ARTIFICIAL INTELLIGENCE",
+    "MSC INFORMATION TECHNOLOGY Y1S1",
+    "MSC INFORMATION TECHNOLOGY Y1S2",
+    "MSC INFORMATION TECHNOLOGY Y2S1 - CYBER SECURITY AND COMPUTER FORENSICS",
+    "PHD IN COMPUTER SCIENCE Y1S1"
+  ],
+  "lecturers": [
+    "ABDALLA MZUNGU",
+    "ABEL CHERUIYOT",
+    "ABIGAEL JERUTO",
+    "AFRIQUE OTIENO",
+    "AGNES KARANJA",
+    "AGNES WAGENI",
+    "ALEX OMONDI",
+    "ALLAN MUCHEMI",
+    "AMOS MAINGI",
+    "AMOS NYAGAH",
+    "ANASTACIA KAMWENDIA",
+    "ANDERSON RIOBA",
+    "ANDREW NDEGE",
+    "ANDREW YOTUI",
+    "ANNE CHEGE",
+    "BALLERINE SHUNZA",
+    "BARACK OUKO",
+    "BEATRICE CHEPKOECH",
+    "BELDINE KWAMBOKA",
+    "BENEDICT ARWA",
+    "BENJAMIN MUTUA",
+    "BENSON KINYANJUI",
+    "BILHA GITAU",
+    "BILHAH GITAU",
+    "BONFACE MUNENE",
+    "BRENDA GAKII",
+    "BRIAN OJIEM",
+    "CAREEN NANJALA",
+    "CAROL KANINI",
+    "CAROL MURIGI",
+    "CAROLINE CHEBET",
+    "CAROLINE WANJIRU",
+    "CATHERINE KURIA",
+    "CATHERINE NJENGA",
+    "CHARITY NYAMBURA",
+    "CHARLES KYANGU",
+    "CHARLES KYANGU EDU",
+    "Charles Odhiambo",
+    "CHARLES ODHIAMBO",
+    "CHRISPIN OGUNA",
+    "CHRISTINE KINYA",
+    "CONDRAD WERE",
+    "DAMARIS WANGUI",
+    "DANIEL IRERI",
+    "DANIEL MUTEMI",
+    "DANIEL MWANGI",
+    "DANIEL OKEYO",
+    "DAVID AMIANI",
+    "DAVID CHEPKONGA",
+    "DAVID GICHOHI",
+    "DAVID KANYI",
+    "DAVID MAINA",
+    "DAVID NJOROGE",
+    "DAVID ONYANGO",
+    "DAVID SHIALA",
+    "DIANA CHEPKOECH",
+    "DORA AKINYI",
+    "DOREEN MWANGI",
+    "DR KIRUBANAND",
+    "DR KIRUBANAND V.B",
+    "DR. -ING. W. G. GIKARU",
+    "DR. AGNES WANJAU",
+    "DR. AGNES WANJAU EDU",
+    "DR. ANDREW KIPKEBUT",
+    "DR. ANN WAMATHAI",
+    "DR. BENJAMIN MUINDI",
+    "DR. BETH MBORE",
+    "DR. BONFACE WANJAU",
+    "DR. BONIFACE WANJAU",
+    "DR. CATHERINE NJOKI",
+    "DR. CHARLES MWIRIGI",
+    "Dr. CHARLES OTUNGA",
+    "DR. CHARLES OTUNGA",
+    "DR. DAVID CHEPKONGA",
+    "DR. DAVID MUGO",
+    "DR. EDNA TOO",
+    "DR. ERIC IRUNGU",
+    "DR. JACOB KITOTO",
+    "DR. JAMES KARORI",
+    "DR. JEFF ARODI",
+    "DR. JOY KIBOR",
+    "DR. KIOGORA THIGA",
+    "DR. LYDIA MWANZIA",
+    "DR. LYDIA PKAREMBA",
+    "DR. MACHARIA SAMUEL",
+    "DR. MARGARET WAIRIMU",
+    "DR. MARGARET WAIRIMU L1T",
+    "DR. MARTHA KIARIE",
+    "DR. MARTHA NDUTA",
+    "DR. MAXWEL KIMAMO",
+    "DR. MAXWEL MUREITHI",
+    "DR. MAXWELL KIMAMO",
+    "DR. MOSES NDWIGA",
+    "DR. NGAIRA MANDELA",
+    "DR. NICODEMUS AKETCH",
+    "DR. NICODEMUS AKETCH R",
+    "DR. NYASHA",
+    "DR. PAUL GITHAIGA",
+    "DR. PETER JUMA",
+    "DR. PETER KAMONI",
+    "DR. RAJESH KANNA R",
+    "DR. SAMUEL MUCHORI",
+    "DR. WICLIFFE ANYANGO",
+    "DR. WILFRED GIKARU",
+    "DR. WYCLIFFE ANYANGO",
+    "DR. WYCLIFFE ARANI",
+    "DR.ANDREW KIPKEBUT",
+    "DR.NYASHA MAPUWEYI",
+    "DUNCAN KEREU",
+    "EDITH MUTHIKE",
+    "ELIJAH NYAMWEHA",
+    "ELIJAH NYAMWEYA",
+    "ELIUD MWANGI",
+    "ELSIE OCHIENG",
+    "EMMA WAMAITHA",
+    "ERIC KIRIINYA",
+    "ERIC MWANGI",
+    "ESTHER KIMANI",
+    "ESTHER MUTUA",
+    "EUSEBIAH NANZALA",
+    "EVANS LANGAT",
+    "EVANS NGUMO",
+    "FAITH BIYAKI",
+    "FELIX OMUSE",
+    "FELIX WERU",
+    "FLORA MWANJA",
+    "FRANCIS MUTUKU",
+    "FRANCIS OPUKA",
+    "FRANCO SITAI",
+    "FRED ONYANGO",
+    "FREDRICK MBOYA",
+    "FREDRICK MWAURA",
+    "GABRIEL MUCHANGI",
+    "GABRIEL NJOROGE",
+    "GEOFFREY MAKORI",
+    "GEOFFREY SAGWE",
+    "GEORGE ABUOR",
+    "GEORGE MUTWIRI",
+    "GEORGE WAINAINA",
+    "GERTRUDE KIDALI",
+    "GIBSON KIPKOECH",
+    "GLADYS MORAA",
+    "GLADYS WAGURA EDU",
+    "GODFREY CHEGE",
+    "HANNINGTONE BLAIR",
+    "HELLEN NYAMBURA",
+    "HILDA MWALE",
+    "HOSEA NYAMBANE",
+    "IAN NZIOKI",
+    "IMMACULATE OLOO",
+    "IRENE JEPCHIRCHIR",
+    "ISAAC WAIGURU",
+    "JAMES MINCHA",
+    "JAMES YUKO",
+    "JANE MWINGA",
+    "JOAN WERU",
+    "JOHN KEBASO",
+    "JOHN WANDAGA",
+    "JOSEPH KAMAU NJUGUNA",
+    "JOSEPH MACHARIA",
+    "JOSEPH NGOTHO",
+    "JOSPHAT GITHUA",
+    "JOSPHAT MUTINDA",
+    "JUDY KANYORO",
+    "JULIET GATHONI",
+    "KELFIN MUNENE",
+    "KENNEDY MUNGARE",
+    "KENNETH MURITHI",
+    "KEVIN NYAKUNDI",
+    "KEVIN OMOLO",
+    "KEZIA KANANA",
+    "KEZZY WAMBUI",
+    "KNOWEN COSMAS",
+    "KURIA KANYINGI",
+    "LAMECK OMWOYO",
+    "LAZIA NAKIBUKA",
+    "LINCOLN KARIUKI",
+    "LINDA OMBOGO",
+    "LINET KAYONGO",
+    "LUCY MWANGI",
+    "LUCY WANJIRU",
+    "MALACH OBISA",
+    "MARK MASEMBO",
+    "MARK ODUOR",
+    "MARY JUMA",
+    "MARY NYAMAINGI",
+    "MAUREEN JEPKORIR",
+    "MAUREEN WAKASAL",
+    "MAUREEN WAKASALA",
+    "MERCY MUGAMBI",
+    "MESHACK KORIR",
+    "MICHAEL MBURU",
+    "MIRIAM KAARA",
+    "MIRRIAM KAARA",
+    "MOHABE CHACHA",
+    "MOLLIE ACHIENG",
+    "MOLLY ATIENO ONYANGO",
+    "MONICA MBUGUA",
+    "MOSES OCHUNG",
+    "MR. CYRUS KAMAU",
+    "NACNY MUTHUI",
+    "NANCY MUTHUI",
+    "NANCY WANJA",
+    "NELLIE NGANGA",
+    "NICHOLAS KAVOI",
+    "NICHOLAS MURIUKI",
+    "NICHOLAS OSIR",
+    "NICHOLAS OYUGI",
+    "OKARI MASEME",
+    "PAUL MIMANO",
+    "PAUL MWANDAWIRO",
+    "PAUL MWANDAWIRO BPSY",
+    "PAUL NYARURI",
+    "PAUL ODINDO",
+    "PHILIP NJORE",
+    "PHILIP OCHARO",
+    "PHILIP WEKESA",
+    "PHINA ONYANGO",
+    "PHINEAS MUTWIRI",
+    "PRISCILLA NJOKI",
+    "PROF. JAMES NGARI",
+    "PROF. KIBAS",
+    "PROF. OWEN NGUMI",
+    "PROF. PETER KIBAS",
+    "PURITY WACHIRA",
+    "RAHAB MWANGI",
+    "RAPHAEL MPUTHIA",
+    "RAWLINGS NYANGAU",
+    "REBECCA ACHIENG",
+    "REDEMPTOR ATIENO",
+    "REDEMTA ANYANGO",
+    "REDEMTOR FAITH ATIENO",
+    "RICHARD KITHOME",
+    "RICHARD KITHOME EDU",
+    "RICHARD MATHENGE",
+    "ROBERT MAOSA",
+    "ROSEMARY IRUNGU",
+    "ROSEMEARY IRUNGU",
+    "ROY KHAEMBA",
+    "SAMBA MWENDWA",
+    "SAMUEL CHEGE",
+    "SAMUEL KARIUKI",
+    "SAMUEL KINUTHIA",
+    "SAMUEL MAINA",
+    "SAMUEL MBUGUA",
+    "SAMUEL MUTHEE",
+    "SAMUEL WAFULA",
+    "SHEILA KIROTWA",
+    "SOLOMON KIMAITA",
+    "STANLEY MUNGA",
+    "STANLEY OTIENO",
+    "STEPHEN OTIENO",
+    "STEVE KORIR",
+    "SYMON MATONYO",
+    "VERONICA VIATA",
+    "VICTOR ODHIAMBO",
+    "VINCENT KOECH",
+    "WILKISTER JUMA",
+    "WINNIE AKINYI",
+    "WINNIE ODWAR",
+    "ZACHARY NJIRU",
+    "ZIPORAH MUTHONI",
+    "ZIPPORAH WAMUYU"
+  ],
+  "rooms": [
+    "A002",
+    "A003",
+    "A103",
+    "A104",
+    "A202",
+    "A202 LAB",
+    "A203",
+    "A303 LAB",
+    "A304 LAB",
+    "A401",
+    "BLENDED",
+    "ICT 1",
+    "ICT 2",
+    "ICT 3",
+    "L003",
+    "L004",
+    "L005",
+    "L006",
+    "L116",
+    "L117",
+    "L118",
+    "L120",
+    "L121",
+    "L203",
+    "L204",
+    "L205",
+    "L206",
+    "L207",
+    "L209",
+    "L210",
+    "L211A",
+    "L211B",
+    "L212",
+    "L213",
+    "L307",
+    "L308",
+    "Laboratory Hematology",
+    "Laboratory Parasitology",
+    "LH005",
+    "LH006",
+    "LH007",
+    "LH008",
+    "LH010",
+    "LH011",
+    "LH012",
+    "ONLINE",
+    "P201",
+    "P202",
+    "P203",
+    "P204",
+    "P205",
+    "P206",
+    "PG2",
+    "PG3",
+    "PG4",
+    "PG5",
+    "PG6",
+    "RM2",
+    "RM3",
+    "SELF PACED",
+    "SELF PACED LEARNING",
+    "Skills laboratory",
+    "ST101",
+    "ST103",
+    "ST901",
+    "ST902",
+    "ST903",
+    "ST904",
+    "ST905",
+    "ST907",
+    "ST908",
+    "Workshop"
+  ],
+  "days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "timeSlots": [
+    "08:00-11:00",
+    "08:00-14:00",
+    "11:00-14:00",
+    "11:00-17:00",
+    "14:00-17:00",
+    "17:30-20:30"
+  ],
+  "blocks": [
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BSN Y1S3",
+      "course": "Bachelor of Science in Nursing",
+      "headerRow": 2,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y1S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 9,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y1S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 16,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y2S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 23,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y2S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 30,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y3S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 37,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y3S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 44,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y4S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 51,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BCS Y4S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 58,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BDS Y1S1",
+      "course": "BDS Programme",
+      "headerRow": 65,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BDS Y2S1",
+      "course": "BDS Programme",
+      "headerRow": 72,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 BIO/GEO",
+      "course": "Bachelor of Education",
+      "headerRow": 79,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 ENGLISH/LITERATURE",
+      "course": "Bachelor of Education",
+      "headerRow": 86,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 GEOGRAPHY/BUSINESS",
+      "course": "Bachelor of Education",
+      "headerRow": 93,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 GEOGRAPHY/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 100,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 GEOGRAPHY/HISTORY",
+      "course": "Bachelor of Education",
+      "headerRow": 107,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 GEOGRAPHY/KISWAHILI",
+      "course": "Bachelor of Education",
+      "headerRow": 114,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 HISTORY/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 121,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 KISWAHILI/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 128,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 KISWAHILI/HISTORY",
+      "course": "Bachelor of Education",
+      "headerRow": 135,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 MATHS/BUSINESS",
+      "course": "Bachelor of Education",
+      "headerRow": 142,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y1S2 MATHS/GEOGRAPHY",
+      "course": "Bachelor of Education",
+      "headerRow": 149,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 BIO/CHEM",
+      "course": "Bachelor of Education",
+      "headerRow": 156,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 BIO/GEO",
+      "course": "Bachelor of Education",
+      "headerRow": 163,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 ENGLISH/LITERATURE",
+      "course": "Bachelor of Education",
+      "headerRow": 170,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 GEOGRAPHY/BUSINESS",
+      "course": "Bachelor of Education",
+      "headerRow": 177,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 GEOGRAPHY/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 184,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 GEOGRAPHY/HISTORY",
+      "course": "Bachelor of Education",
+      "headerRow": 191,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 GEOGRAPHY/KISWAHILI",
+      "course": "Bachelor of Education",
+      "headerRow": 198,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 HISTORY/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 205,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 HISTORY/KISWAHILI",
+      "course": "Bachelor of Education",
+      "headerRow": 212,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 KISWAHILI/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 219,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 MATHS/BIO",
+      "course": "Bachelor of Education",
+      "headerRow": 226,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 MATHS/BUSINESS",
+      "course": "Bachelor of Education",
+      "headerRow": 233,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 MATHS/CHEM",
+      "course": "Bachelor of Education",
+      "headerRow": 240,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y2S1 MATHS/GEOGRAPHY",
+      "course": "Bachelor of Education",
+      "headerRow": 247,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y3S1 ENGLISH/LITERATURE",
+      "course": "Bachelor of Education",
+      "headerRow": 254,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 ENGLISH/LITERATURE",
+      "course": "Bachelor of Education",
+      "headerRow": 304,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 GEOGRAPHY/BUSINESS",
+      "course": "Bachelor of Education",
+      "headerRow": 311,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00",
+        "17:30-20:30"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 GEOGRAPHY/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 319,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 GEOGRAPHY/HISTORY",
+      "course": "Bachelor of Education",
+      "headerRow": 326,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 GEOGRAPHY/KISWAHILI",
+      "course": "Bachelor of Education",
+      "headerRow": 333,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 HISTORY/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 340,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 HISTORY/KISWAHILI",
+      "course": "Bachelor of Education",
+      "headerRow": 347,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 KIWAHILI/CRE",
+      "course": "Bachelor of Education",
+      "headerRow": 354,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 MATHS/BUSINESS",
+      "course": "Bachelor of Education",
+      "headerRow": 361,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00",
+        "17:30-20:30"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BED Y4S2 MATHS/GEOGRAPHY",
+      "course": "Bachelor of Education",
+      "headerRow": 369,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BES Y3S2",
+      "course": "Bachelor of Environmental Studies",
+      "headerRow": 376,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BPSY Y2S1",
+      "course": "Bachelor of Psychology",
+      "headerRow": 383,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "BPSY Y3S2",
+      "course": "Bachelor of Psychology",
+      "headerRow": 390,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "DSE Y1S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 481,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "DSE Y1S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 488,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "DSE Y2S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 495,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "DSE Y2S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 502,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Mangu Campus",
+      "classGroup": "DSE Y3S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 509,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CBM MOD 1 TERM 2",
+      "course": "Certificate in Business Management",
+      "headerRow": 2,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CBM MOD 1 TERM 3",
+      "course": "Certificate in Business Management",
+      "headerRow": 9,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CBM MOD 2 TERM 1",
+      "course": "Certificate in Business Management",
+      "headerRow": 16,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CBM MOD 2 TERM 2",
+      "course": "Certificate in Business Management",
+      "headerRow": 23,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CDM Y1S2",
+      "course": "CDM Programme",
+      "headerRow": 30,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CICT MOD 1 TERM 2",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 58,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CICT MOD 1 TERM 3",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 65,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CICT MOD 2 TERM 1",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 72,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CICT MOD 2 TERM 2",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 79,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CFB MOD 1 TERM 2",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 93,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CFB MOD 1 TERM 3",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 100,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CFB MOD 2 TERM 1",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 107,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "CFB MOD 2 TERM 2",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 114,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "DSE Y1S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 422,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "DSE Y2S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 429,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "DSE Y2S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 436,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Nairobi City Campus",
+      "classGroup": "DSE Y3S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 443,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y1S1",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 2,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y1S2",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 13,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y2S1",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 24,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y2S2",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 35,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S1 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 46,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S1 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 57,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S1 HUMAN RESOURCES",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 68,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S1 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 79,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S2 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 90,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S2 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 101,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S2 HUMAN RESOURCES",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 112,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y3S2 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 123,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S1 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 134,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S1 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 145,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S1 HUMAN RESOURCES",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 156,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S1 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 167,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S2 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 178,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S2 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 189,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S2 HUMAN RESOURCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 200,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBAM Y4S2 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 211,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y1S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 222,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y1S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 233,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y2S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 244,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y2S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 255,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y3S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 266,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y3S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 277,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y4S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 288,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BAF Y4S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 299,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y1S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 310,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y1S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 321,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y2S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 332,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y2S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 343,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y3S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 354,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y3S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 365,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y4S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 376,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BBIT Y4S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 387,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y1S1",
+      "course": "Bachelor of Commerce",
+      "headerRow": 398,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y1S2",
+      "course": "Bachelor of Commerce",
+      "headerRow": 409,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y2S1",
+      "course": "Bachelor of Commerce",
+      "headerRow": 420,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y2S2",
+      "course": "Bachelor of Commerce",
+      "headerRow": 431,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S1 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 442,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S1 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 453,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S1 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 464,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S1 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 475,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S2 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 486,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S2 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 497,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S2 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 508,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y3S2 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 519,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S1 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 530,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S1 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 541,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S1 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 552,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S1 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 563,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S2 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 574,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S2 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 585,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S2 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 596,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCOM Y4S2 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 607,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y1S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 618,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y1S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 629,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y2S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 640,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y2S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 651,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y3S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 662,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y3S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 673,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y4S1",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 684,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BCS Y4S2",
+      "course": "Bachelor of Computer Science",
+      "headerRow": 695,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BES Y1S2",
+      "course": "Bachelor of Environmental Studies",
+      "headerRow": 706,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHSM Y2S1",
+      "course": "BHSM Programme",
+      "headerRow": 717,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y1S1",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 728,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y1S2",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 739,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y2S1",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 750,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y2S2",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 761,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y3S1",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 772,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y3S2",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 783,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y4S1",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 794,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BHTM Y4S2",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 805,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y1S1",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 816,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y1S2",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 827,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y2S1",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 838,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y2S2",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 849,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y3S1",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 860,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y3S2",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 871,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y4S1",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 882,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BIRD Y4S2",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 893,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y2S1",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 904,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y2S2",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 915,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y3S1 JOURNALISM",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 926,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y3S1 PR",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 937,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y3S2 DJ",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 948,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y3S2 PR",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 959,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y4S1 DJ",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 970,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y4S1 PR",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 981,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y4S2 JOURNALISM",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 992,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BMDC Y4S2 PR",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 1003,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y1S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1014,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y1S2",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1025,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y2S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1036,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y2S2",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1047,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y3S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1058,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y3S2",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1069,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y4S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1080,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSM Y4S2",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 1091,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSY Y1S1",
+      "course": "Bachelor of Psychology",
+      "headerRow": 1102,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSY Y1S2",
+      "course": "Bachelor of Psychology",
+      "headerRow": 1113,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSY Y2S2",
+      "course": "Bachelor of Psychology",
+      "headerRow": 1124,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSY Y3S1",
+      "course": "Bachelor of Psychology",
+      "headerRow": 1135,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSY Y3S2",
+      "course": "Bachelor of Psychology",
+      "headerRow": 1146,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPSY Y4S2",
+      "course": "Bachelor of Psychology",
+      "headerRow": 1157,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPT Y2S1",
+      "course": "BPT Programme",
+      "headerRow": 1168,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPT Y3S1",
+      "course": "BPT Programme",
+      "headerRow": 1179,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BPT Y4S2",
+      "course": "BPT Programme",
+      "headerRow": 1190,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y1S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1201,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y1S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1212,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y2S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1223,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y2S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1234,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y3S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1245,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y3S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1256,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y4S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1267,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSCIT Y4S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 1278,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y1S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1289,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y1S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1300,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y2S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1311,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y2S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1322,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y3S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1333,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y3S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1344,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y4S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1355,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BSE Y4S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 1366,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BST Y2S1",
+      "course": "Bachelor of Science in Telecommunication",
+      "headerRow": 1388,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BST Y2S2",
+      "course": "Bachelor of Science in Telecommunication",
+      "headerRow": 1399,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "BST Y4S1",
+      "course": "Bachelor of Science in Telecommunication",
+      "headerRow": 1410,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "CDM Y1S1",
+      "course": "CDM Programme",
+      "headerRow": 1443,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "CDM Y1S2",
+      "course": "CDM Programme",
+      "headerRow": 1454,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "CJMS ZU Y1S2",
+      "course": "Certificate in Journalism and Media Studies",
+      "headerRow": 1575,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DCMS ZU Y2S1",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1685,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DCMS ZU Y2S2",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1696,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DCMS ZU Y3S1",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1707,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DSE Y1S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 2466,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DSE Y1S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 2477,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DSE Y2S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 2488,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DSE Y2S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 2499,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DSE Y3S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 2510,
+      "timeSlots": []
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y1S1",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 2,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y1S2",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 9,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y2S1",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 16,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00",
+        "17:30-20:30"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y2S2",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 23,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S1 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 30,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S1 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 37,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S1 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 44,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S1 HUMAN RESOURCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 51,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S2 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 58,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S2 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 65,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S2 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 72,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y3S2 HUMAN RESOURCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 79,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S1 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 86,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S1 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 93,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S1 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 100,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S1 HUMAN RESOURCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 107,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S2 ACCOUNTING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 114,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S2 FINANCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 121,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S2 MARKETING",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 128,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBAM Y4S2 HUMAN RESOURCE",
+      "course": "Bachelor of Business Administration and Management",
+      "headerRow": 135,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y1S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 142,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y1S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 149,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y2S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 156,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y2S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 163,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y3S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 170,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y3S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 177,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y4S1",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 184,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAF Y4S2",
+      "course": "Bachelor of Accounting and Finance",
+      "headerRow": 191,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAJ Y2S1",
+      "course": "Bachelor of Arts in Journalism",
+      "headerRow": 198,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAJ Y3S2",
+      "course": "Bachelor of Arts in Journalism",
+      "headerRow": 205,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAJ Y4S1",
+      "course": "Bachelor of Arts in Journalism",
+      "headerRow": 212,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BAJ Y4S2",
+      "course": "Bachelor of Arts in Journalism",
+      "headerRow": 219,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y1S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 226,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y1S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 233,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y2S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 240,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y2S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 247,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y3S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 254,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y3S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 261,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y4S1",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 268,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BBIT Y4S2",
+      "course": "Bachelor of Business Information Technology",
+      "headerRow": 275,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y1S1",
+      "course": "Bachelor of Commerce",
+      "headerRow": 282,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y1S2",
+      "course": "Bachelor of Commerce",
+      "headerRow": 289,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y2S1",
+      "course": "Bachelor of Commerce",
+      "headerRow": 296,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y2S2",
+      "course": "Bachelor of Commerce",
+      "headerRow": 303,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S1 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 310,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S1 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 317,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S1 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 324,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S1 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 331,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S2 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 338,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S2 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 345,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S2 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 352,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y3S2 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 359,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S1 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 366,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S1 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 373,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S1 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 380,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S1 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 387,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S2 ACCOUNTING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 394,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S2 FINANCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 401,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S2 MARKETING",
+      "course": "Bachelor of Commerce",
+      "headerRow": 408,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BCOM Y4S2 HUMAN RESOURCE",
+      "course": "Bachelor of Commerce",
+      "headerRow": 415,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BHTM Y2S1",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 422,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BHTM Y2S2",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 429,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BHTM Y3S1",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 436,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BHTM Y3S2",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 443,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BHTM Y4S2",
+      "course": "Bachelor of Hospitality and Tourism Management",
+      "headerRow": 450,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BIRD Y2S1",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 457,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BIRD Y2S2",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 464,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BIRD Y3S2",
+      "course": "Bachelor of International Relations and Diplomacy",
+      "headerRow": 471,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y1S2",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 478,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y2S1",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 485,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y2S2",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 492,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y3S1 DIGITAL JOURNALISM",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 499,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y3S1 PUBLIC RELATIONS",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 506,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y3S2 DIGITAL JOURNALISM",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 513,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y3S2 PUBLIC RELATIONS",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 520,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y4S1 DIGITAL JOURNALISM",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 527,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y4S1 PUBLIC RELATIONS",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 534,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00",
+        "17:30-20:30"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y4S2 DIGITAL JOURNALISM",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 541,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BMDC Y4S2 PUBLIC RELATIONS",
+      "course": "Bachelor of Media and Digital Communication",
+      "headerRow": 548,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BPSM Y1S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 555,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BPSM Y2S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 562,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BPSM Y2S2",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 569,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BPSM Y3S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 576,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BPSM Y3S2",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 583,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BPSM Y4S1",
+      "course": "Bachelor of Purchasing and Supply Management",
+      "headerRow": 590,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y1S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 597,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00",
+        "17:30-20:30"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y1S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 604,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y2S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 611,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y2S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 618,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y3S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 625,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y3S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 632,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y4S1",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 639,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSCIT Y4S2",
+      "course": "Bachelor of Science in Information Technology",
+      "headerRow": 646,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y1S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 653,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y1S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 660,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y2S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 667,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y2S1 GROUP 2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 674,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y2S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 681,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y3S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 688,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y3S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 695,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y3S2 GROUP 2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 702,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y4S1",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 709,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "BSE Y4S2",
+      "course": "Bachelor of Software Engineering",
+      "headerRow": 716,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CBM MOD 1 TERM 1",
+      "course": "Certificate in Business Management",
+      "headerRow": 723,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CBM MOD 1 TERM 2",
+      "course": "Certificate in Business Management",
+      "headerRow": 730,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CBM MOD 1 TERM 3",
+      "course": "Certificate in Business Management",
+      "headerRow": 737,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CBM MOD 2 TERM 1",
+      "course": "Certificate in Business Management",
+      "headerRow": 744,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CBM MOD 2 TERM 2",
+      "course": "Certificate in Business Management",
+      "headerRow": 751,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CCF Y1S1",
+      "course": "Certificate in Community Development",
+      "headerRow": 758,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CCF Y1S2",
+      "course": "Certificate in Community Development",
+      "headerRow": 765,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CDM Y1S1",
+      "course": "CDM Programme",
+      "headerRow": 786,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE MOD 1 TERM 1",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 793,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE MOD 1 TERM 2",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 800,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE MOD 1 TERM 3",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 807,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE MOD 2 TERM 1",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 814,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE MOD 2 TERM 2",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 821,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE MOD 2 TERM 3",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 828,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE Y1S1",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 835,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE Y1S2",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 842,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CEE Y2S1",
+      "course": "Certificate in Electrical and Electronics Engineering",
+      "headerRow": 849,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CICT MOD 1 TERM 1",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 898,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CICT MOD 1 TERM 2",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 905,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CICT MOD 1 TERM 3",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 912,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CICT MOD 2 TERM 1",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 919,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CICT MOD 2 TERM 2",
+      "course": "Certificate in Information Communication Technology",
+      "headerRow": 926,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CFB MOD 1 TERM 1",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 947,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CFB MOD 1 TERM 2",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 954,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CFB MOD 1 TERM 3",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 961,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CFB MOD 2 TERM 1",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 968,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CFB MOD 2 TERM 2",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 975,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CFB MOD 2 TERM 3",
+      "course": "Certificate in Finance and Banking",
+      "headerRow": 982,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CJMS ZU Y1S1",
+      "course": "Certificate in Journalism and Media Studies",
+      "headerRow": 989,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "CJMS ZU Y1S2",
+      "course": "Certificate in Journalism and Media Studies",
+      "headerRow": 996,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DCMS ZU Y1S1",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1066,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DCMS ZU Y1S2",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1073,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DCMS ZU Y2S1",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1080,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DCMS ZU Y2S2",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1087,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DCMS ZU Y3S1",
+      "course": "Diploma in Communication and Media Studies",
+      "headerRow": 1094,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 1 TERM 1",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1150,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 1 TERM 2",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1157,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 1 TERM 3",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1164,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 2 TERM 1",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1171,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 2 TERM 2",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1178,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 2 TERM 3",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1185,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 3 TERM 1",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1192,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 3 TERM 2",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1199,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE MOD 3 TERM 3",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1206,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE Y1S1",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1213,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE Y1S2",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1220,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE Y2S1",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1227,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE Y2S2",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1234,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE Y3S1",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1241,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DEE Y3S2",
+      "course": "Diploma in Electrical Engineering",
+      "headerRow": 1248,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DFT Y1S1",
+      "course": "Diploma in Fashion and Textile Design",
+      "headerRow": 1276,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DFT Y1S2",
+      "course": "Diploma in Fashion and Textile Design",
+      "headerRow": 1283,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DFT Y2S1",
+      "course": "Diploma in Fashion and Textile Design",
+      "headerRow": 1290,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DFT Y2S2",
+      "course": "Diploma in Fashion and Textile Design",
+      "headerRow": 1297,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DFT Y3S1",
+      "course": "Diploma in Fashion and Textile Design",
+      "headerRow": 1304,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DSE Y1S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 1570,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DSE Y1S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 1577,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DSE Y2S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 1584,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DSE Y2S1 GROUP 2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 1591,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DSE Y2S2",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 1598,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Ruiru Campus",
+      "classGroup": "DSE Y3S1",
+      "course": "Diploma in Software Engineering",
+      "headerRow": 1605,
+      "timeSlots": [
+        "08:00-11:00",
+        "11:00-14:00",
+        "14:00-17:00"
+      ]
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MASTER OF BUSINESS ADMINISTRATION Y2S1 - FINANCE AND INVESTMENT SPECIALIZATION",
+      "course": "Master of Business Administration",
+      "headerRow": 2,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MASTER OF BUSINESS ADMINISTRATION Y2S1 - STRATEGIC MANAGEMENT SPECIALIZATION",
+      "course": "Master of Business Administration",
+      "headerRow": 12,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MASTER OF BUSINESS ADMINISTRATION Y2S1 - BUSINESS INTELLIGENCE AND DATA ANALYTICS",
+      "course": "Master of Business Administration",
+      "headerRow": 22,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC INFORMATION TECHNOLOGY Y1S1",
+      "course": "Master of Science in Information Technology",
+      "headerRow": 2,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC INFORMATION TECHNOLOGY Y1S2",
+      "course": "Master of Science in Information Technology",
+      "headerRow": 13,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC INFORMATION TECHNOLOGY Y2S1 - SOFTWARE ENGINEERING",
+      "course": "Master of Science in Information Technology",
+      "headerRow": 24,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC INFORMATION TECHNOLOGY Y2S1 - DATA SCIENCE",
+      "course": "Master of Science in Information Technology",
+      "headerRow": 35,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC INFORMATION TECHNOLOGY Y2S1 - CYBER SECURITY AND COMPUTER FORENSICS",
+      "course": "Master of Science in Information Technology",
+      "headerRow": 46,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC COMPUTER SCIENCE Y1S1",
+      "course": "Master of Science in Computer Science",
+      "headerRow": 2,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC COMPUTER SCIENCE Y1S2",
+      "course": "Master of Science in Computer Science",
+      "headerRow": 13,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "MSC COMPUTER SCIENCE Y2S1 - ARTIFICIAL INTELLIGENCE",
+      "course": "Master of Science in Computer Science",
+      "headerRow": 24,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "DOCTOR OF PHILOSOPHY IN BUSINESS ADMINISTRATION AND MANAGEMENT - Y2S1",
+      "course": "Doctor of Philosophy in Business Administration and Management",
+      "headerRow": 2,
+      "timeSlots": []
+    },
+    {
+      "campus": "Pure Online",
+      "classGroup": "PHD IN COMPUTER SCIENCE Y1S1",
+      "course": "Doctor of Philosophy in Computer Science",
+      "headerRow": 2,
+      "timeSlots": []
+    }
+  ]
+}
